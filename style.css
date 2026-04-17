@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#dashboard {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.widget {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+  background: #f9f9f9;
+}
+
+.widget select,
+.widget button {
+  margin-top: 5px;
+  width: 100%;
+}
+
+canvas {
+  margin-top: 10px;
+}
