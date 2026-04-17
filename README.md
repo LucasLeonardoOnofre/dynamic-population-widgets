@@ -27,13 +27,6 @@ Chart.js (data visualisation)
 API Ninjas (population dataset)
 Project Structure
 /project-folder
-│
-├── index.html        # Main dashboard page
-├── style.css         # Styling for layout and widgets
-├── app.js            # PopulationWidget class and logic
-└── README.md         # Project documentation
-How It Works
-1. Dashboard
 
 When the page loads, a dashboard is displayed with an “Add Widget” button.
 
