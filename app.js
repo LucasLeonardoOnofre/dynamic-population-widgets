@@ -67,7 +67,7 @@ this.status.textContent = "Loading";
 try {
   const res = await fetch(url, {
   headers: {
-    "X-Api-Key": "dNKxPtW6GUnZbB2TG3EiPczX0K4pzDq0C7vLKMxg"
+    "X-Api-Key": "YOU API PW"
   }
 });
 if (!res.ok) {
